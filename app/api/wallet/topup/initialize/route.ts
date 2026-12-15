@@ -2,8 +2,8 @@ import crypto from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { ghsToPesewas, normalizeGhanaPhone } from "@/lib/bundleCatalog";
 
-export const MIN_TOPUP_GHS = 10;
-export const MAX_TOPUP_GHS = 5000;
+const MIN_TOPUP_GHS = 10;
+const MAX_TOPUP_GHS = 5000;
 
 export async function POST(req: NextRequest) {
   const secretKey = process.env.PAYSTACK_SECRET_KEY;
